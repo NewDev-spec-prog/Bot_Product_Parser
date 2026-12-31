@@ -26,4 +26,3 @@ async def get_product(url: str, session):
                 return -1
             else:
                 return -2
-# print(asyncio.run(get_product('https://web.telegram.org/k/#@searcher_pro_duct_bot')))
