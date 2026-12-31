@@ -1,0 +1,1 @@
+aiogram, aiosqlite, aiohttp, beautifulsoup4, python-dotenv
