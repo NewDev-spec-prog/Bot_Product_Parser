@@ -77,17 +77,3 @@ class Data_Base():
                 sorted.sort(key=lambda x: x[-1])
                 return f'Наиболее низкая цена на товар: {sorted[0][0]}, цена: {sorted[0][-1]} рублей'
             return 0
-
-
-# async def session():
-#     timeout = aiohttp.ClientTimeout(total=10)
-#     async with aiohttp.ClientSession(timeout=timeout) as session:
-#         bd = Data_Base(session)
-#         # await bd.create()
-#         # res = await bd.insert_info(12335, 'Prod', 'https://www.pepper.ru/deals/ssd-netac-nv2000-1tb-m-2-715097')
-#         res = await bd.get_price(12335, 'Prod', session)
-#         print(res)
-#         # print(res)
-# # print(asyncio.run(bd.get_price(12345, 'Prod')))
-# # print(asyncio.run(bd.create()))
-# asyncio.run(session())
