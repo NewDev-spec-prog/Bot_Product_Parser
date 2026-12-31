@@ -14,4 +14,4 @@
 ## Запуск
 1. Установить зависимости из requirements.txt
 2. Переименовать example.env в config.env и указать токен Telegram-бота
-3. Запустить main.py
+3. Запустить Bot_Parser_Product.py
